@@ -1,0 +1,73 @@
+.toggles {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  display: flex;
+  gap: var(--space-2);
+  pointer-events: auto;
+  transition: right var(--dur-med) var(--ease-out);
+}
+
+/* Keep the toggles reachable while a panel covers the right edge */
+@media (min-width: 768px) {
+  .shifted {
+    right: calc(min(440px, 94vw) + var(--space-4));
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-full);
+  background: var(--surface-chip);
+  border: 1px solid var(--color-border);
+  backdrop-filter: blur(10px);
+  font-size: 14px;
+  font-weight: 500;
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--color-accent);
+  box-shadow: var(--glow-accent);
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn[aria-pressed='true'] {
+  border-color: var(--color-accent);
+  color: var(--color-accent-soft);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .btn span:not(.srOnly) {
+    display: none;
+  }
+  .btn {
+    padding: 0;
+    justify-content: center;
+  }
+}

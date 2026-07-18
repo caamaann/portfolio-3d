@@ -1,0 +1,57 @@
+/* Design tokens — generated with ui-ux-pro-max (Immersive/Interactive, Dark OLED) */
+:root {
+  /* color */
+  --color-background: #0f172a;
+  --color-foreground: #f8fafc;
+  --color-primary: #1e293b;
+  --color-on-primary: #ffffff;
+  --color-secondary: #334155;
+  --color-muted: #272f42;
+  --color-muted-foreground: #94a3b8;
+  --color-border: #475569;
+  --color-accent: #8b5cf6;
+  --color-accent-soft: #c4b5fd;
+  --color-terminal: #22c55e;
+  --color-destructive: #ef4444;
+
+  /* surfaces over the 3D canvas */
+  --surface-panel: rgba(15, 23, 42, 0.84);
+  --surface-chip: rgba(15, 23, 42, 0.72);
+
+  /* typography */
+  --font-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Share Tech Mono', 'Consolas', monospace;
+
+  /* spacing (4px rhythm) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  /* radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --dur-fast: 180ms;
+  --dur-med: 260ms;
+
+  /* z scale */
+  --z-canvas: 0;
+  --z-overlay: 10;
+  --z-panel: 20;
+  --z-nav: 30;
+  --z-toast: 40;
+  --z-loader: 100;
+
+  /* glow */
+  --glow-accent: 0 0 10px rgba(139, 92, 246, 0.55);
+  --glow-terminal: 0 0 10px rgba(34, 197, 94, 0.45);
+}
